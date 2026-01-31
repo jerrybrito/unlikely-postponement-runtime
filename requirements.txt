@@ -1,0 +1,2 @@
+# Requires: abstract-unlikelihood
+# (Not available on PyPI)
